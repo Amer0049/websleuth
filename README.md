@@ -8,6 +8,7 @@
 [![API Security](https://img.shields.io/badge/API%20Security-OWASP%20Top%2010-E34F26.svg)](cheatsheets/api-testing.md)
 [![Cheat Sheets](https://img.shields.io/badge/Cheat%20Sheets-Portfolio%20Ready-success.svg)](#whats-inside)
 [![Labs](https://img.shields.io/badge/Labs-TryHackMe%20%7C%20HTB-212121.svg)](#authorized-use-only)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-Shadow-212121.svg)](https://tryhackme.com/p/Shadow)
 
 Sharp, portable reference sheets for web & API security testing — Proxyman, Burp Suite, OWASP API Top 10, SQLi, XSS, and recon. Built for lab practice, clear writeups, and a resume that shows you actually know the workflow.
 
@@ -66,10 +67,21 @@ If these notes helped your lab or interview prep — **star the repo** so other 
 
 ---
 
+## About the author
+
+**Shadow Mimo** is building practical skills in **web and API penetration testing**, with a focus on API security, the OWASP API Security Top 10, and hands-on work with tools like **Burp Suite** and **Proxyman**.
+
+This repository is part of learning in public: clear, lab-ready reference sheets for authorized practice on platforms like TryHackMe and HackTheBox — the kind of material that shows process, not just buzzwords.
+
+- TryHackMe: [tryhackme.com/p/Shadow](https://tryhackme.com/p/Shadow)
+- GitHub: [Amer0049](https://github.com/Amer0049) · this project: [WebSleuth](https://github.com/Amer0049/websleuth)
+
+Open to opportunities in application security and ethical hacking. Feedback and corrections on these sheets are welcome.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
 
 ---
 
-Made by Shadow Mimo · Follow me on TryHackMe & HackTheBox
+Made by [Shadow Mimo](https://github.com/Amer0049) · Follow me on [TryHackMe](https://tryhackme.com/p/Shadow) & HackTheBox
