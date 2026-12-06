@@ -76,7 +76,7 @@ This repository is part of learning in public: clear, lab-ready reference sheets
 - TryHackMe: [tryhackme.com/p/Shadow](https://tryhackme.com/p/Shadow)
 - GitHub: [Amer0049](https://github.com/Amer0049) · this project: [WebSleuth](https://github.com/Amer0049/websleuth)
 
-Open to opportunities in application security and ethical hacking. Feedback and corrections on these sheets are welcome.
+Always learning and building in AppSec. Feedback and corrections on these sheets are welcome.
 
 ## License
 
